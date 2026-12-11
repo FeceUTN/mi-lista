@@ -31,6 +31,8 @@
 <section class="composer" id="composer">
   <div class="chips" id="chips" role="tablist" aria-label="Categorías"></div>
 
+  <button class="catsbtn" id="catsBtn" type="button">✎ Editar categorías</button>
+
   <form class="add" id="addForm" autocomplete="off">
     <input
       class="add__input"
@@ -73,6 +75,15 @@
     <button class="ask__no" id="askNo" type="button">No</button>
     <button class="ask__yes" id="askYes" type="button">Sí, borrar</button>
   </div>
+</dialog>
+
+<dialog class="cats" id="cats">
+  <div class="cats__head">
+    <h2 class="cats__title">Categorías</h2>
+    <button class="cats__close" id="catsClose" type="button" aria-label="Cerrar">✕</button>
+  </div>
+  <p class="cats__help">Tocá una para cambiarle el nombre o el dibujito.</p>
+  <div class="cats__list" id="catsList"></div>
 </dialog>
 
 <dialog class="cfg" id="cfg">

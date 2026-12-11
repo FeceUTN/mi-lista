@@ -1,5 +1,5 @@
 /* Service worker: la app funciona sin internet */
-var CACHE = 'milista-v6';
+var CACHE = 'milista-v7';
 var ASSETS = [
   './',
   './index.html',
